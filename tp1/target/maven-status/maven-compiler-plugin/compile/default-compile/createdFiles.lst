@@ -1,0 +1,15 @@
+fr/ynov/catalogue/model/StatutProduit.class
+fr/ynov/catalogue/dto/SortieStockRequest.class
+fr/ynov/catalogue/repository/ProduitRepository.class
+fr/ynov/catalogue/exception/ProduitIntrouvableException.class
+fr/ynov/catalogue/controller/ProduitController.class
+fr/ynov/catalogue/service/ProduitService.class
+fr/ynov/catalogue/dto/ProduitRequest.class
+fr/ynov/catalogue/exception/StockInsuffisantException.class
+fr/ynov/catalogue/exception/GestionnaireErreurs.class
+fr/ynov/catalogue/exception/TriInvalideException.class
+fr/ynov/catalogue/dto/ProduitDto.class
+fr/ynov/catalogue/CatalogueApplication.class
+fr/ynov/catalogue/model/Produit.class
+fr/ynov/catalogue/exception/ReferenceDejaUtiliseeException.class
+fr/ynov/catalogue/exception/VersionObsoleteException.class

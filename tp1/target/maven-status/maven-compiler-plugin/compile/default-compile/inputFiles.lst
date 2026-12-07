@@ -1,0 +1,15 @@
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/CatalogueApplication.java
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/controller/ProduitController.java
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/dto/ProduitDto.java
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/dto/ProduitRequest.java
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/dto/SortieStockRequest.java
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/exception/GestionnaireErreurs.java
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/exception/ProduitIntrouvableException.java
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/exception/ReferenceDejaUtiliseeException.java
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/exception/StockInsuffisantException.java
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/exception/TriInvalideException.java
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/exception/VersionObsoleteException.java
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/model/Produit.java
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/model/StatutProduit.java
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/repository/ProduitRepository.java
+/Users/timeo/Documents/Ynov/webServices/tp1/src/main/java/fr/ynov/catalogue/service/ProduitService.java
