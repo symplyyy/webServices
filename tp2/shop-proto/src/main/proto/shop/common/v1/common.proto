@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+// Types partages par tous les services de la boutique.
+package shop.common.v1;
+
+option java_multiple_files = true;
+option java_package = "fr.ynov.shop.common.v1";
+option java_outer_classname = "CommonProto";
+
+// Montant monetaire sans virgule flottante : un entier en plus petite unite (centimes).
+// 155,70 EUR => { currency_code: "EUR", amount_minor: 15570 }
+message Money {
+  // Code devise ISO 4217 (ex. "EUR").
+  string currency_code = 1;
+  // Montant en plus petite unite de la devise (centimes pour l'euro).
+  int64 amount_minor = 2;
+}
+
+// Erreur renvoyee dans un flux (ou un resultat) quand on ne peut pas utiliser le statut gRPC de l'appel.
+message Error {
+  // Nom du code de statut gRPC (ex. "NOT_FOUND", "FAILED_PRECONDITION").
+  string code = 1;
+  // Message lisible.
+  string message = 2;
+  // Service a l'origine de l'erreur (ex. "catalog-service").
+  string source_service = 3;
+}
